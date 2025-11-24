@@ -2,7 +2,7 @@ import math
 import random
 
 # check if a number is prime
-def check_prime(n):
+def checkifprime(n):
     if n <= 1:
         return False
     
@@ -130,4 +130,5 @@ print("\n--- Final Results ---")
 for j in sorted_jobs:
     # j[0] is job name, j[1] is score
     if j[1] > 0:
+
         print(j[0], ":", j[1], "points")
