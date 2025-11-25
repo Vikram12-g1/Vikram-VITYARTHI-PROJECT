@@ -1,7 +1,7 @@
 import math
 import random
 
-def check_prime(n):
+def checkifnoprime(n):
     if n <= 1:
         return False
     
@@ -113,4 +113,5 @@ sorted_jobs = sort_jobs(job_items)
 print("\n--- Final Results ---")
 for j in sorted_jobs:
     if j[1] > 0:
+
         print(j[0], ":", j[1], "points")
